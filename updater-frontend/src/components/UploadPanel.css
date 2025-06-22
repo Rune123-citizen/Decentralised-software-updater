@@ -1,0 +1,41 @@
+.upload-panel {
+  background: var(--card-bg);
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px var(--card-shadow);
+}
+
+.upload-panel h3 {
+  color: var(--text-color);
+}
+
+.upload-panel input,
+.upload-panel button {
+  margin-top: 10px;
+}
+
+.upload-panel input {
+  padding: 10px;
+  width: 100%;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  background: var(--card-bg);
+  color: var(--text-color);
+}
+
+.upload-panel button {
+  margin-top: 15px;
+  padding: 12px;
+  width: 100%;
+  background: var(--button-gradient);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.upload-panel button:hover {
+  background: var(--button-gradient-hover);
+}
+

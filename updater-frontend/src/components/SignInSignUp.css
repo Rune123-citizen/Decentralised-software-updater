@@ -1,0 +1,84 @@
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: var(--bg-color);
+}
+
+.login-box {
+  background: var(--card-bg);
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 0 15px var(--card-shadow);
+  width: 350px;
+  text-align: center;
+}
+
+.login-box h2 {
+  margin-bottom: 20px;
+  color: var(--text-color);
+}
+
+.login-box input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  background: var(--card-bg);
+  color: var(--text-color);
+  transition: all 0.3s;
+}
+
+.login-box input:focus {
+  border-color: var(--accent-color);
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  background: var(--button-gradient);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: var(--button-gradient-hover);
+}
+
+.toggle-text,
+.forgot-text,
+.logout-text {
+  margin-top: 10px;
+  color: var(--text-color);
+}
+
+.toggle-link,
+.logout-link {
+  color: var(--primary-color);
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.strength {
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.strength-weak {
+  color: red;
+}
+
+.strength-medium {
+  color: orange;
+}
+
+.strength-strong {
+  color: green;
+}
+

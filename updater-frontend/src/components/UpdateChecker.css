@@ -1,0 +1,57 @@
+.update-checker {
+  background: var(--card-bg);
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px var(--card-shadow);
+}
+
+.update-checker h3 {
+  color: var(--text-color);
+}
+
+.update-checker button {
+  margin-top: 15px;
+  padding: 12px;
+  width: 100%;
+  background: var(--button-gradient);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.update-checker button:hover {
+  background: var(--button-gradient-hover);
+}
+
+.status-message {
+  font-style: italic;
+  margin-top: 10px;
+  color: #888;
+}
+
+.verify-result.valid {
+  color: green;
+  font-weight: bold;
+}
+
+.verify-result.invalid {
+  color: red;
+  font-weight: bold;
+}
+
+.download-button {
+  margin-top: 10px;
+  padding: 8px 16px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.download-button:hover {
+  background-color: #0056b3;
+}
+

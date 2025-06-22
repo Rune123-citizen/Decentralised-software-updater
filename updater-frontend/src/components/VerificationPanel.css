@@ -1,0 +1,39 @@
+/* src/components/VerificationPanel.css */
+.verification-panel {
+  background: var(--card-bg);
+  padding: 20px;
+  border-radius: 8px;
+  margin: 20px 0;
+}
+
+.verification-panel input[type="text"],
+.verification-panel input[type="file"] {
+  margin-bottom: 10px;
+  display: block;
+  padding: 8px;
+  width: 100%;
+}
+
+.verification-panel button {
+  padding: 10px 20px;
+  background: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.verify-status {
+  margin-top: 10px;
+  padding: 8px;
+  border-radius: 6px;
+}
+.verify-status.valid {
+  background-color: #d4edda;
+  color: #155724;
+}
+.verify-status.invalid {
+  background-color: #f8d7da;
+  color: #721c24;
+}
+

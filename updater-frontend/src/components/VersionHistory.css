@@ -1,0 +1,28 @@
+.version-history {
+  background: var(--card-bg);
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px var(--card-shadow);
+}
+
+.version-history h3 {
+  color: var(--text-color);
+}
+
+.version-item {
+  margin-bottom: 10px;
+  padding: 10px;
+  background: var(--bg-color);
+  border-radius: 6px;
+  border: 1px solid var(--accent-color);
+}
+
+.version-item p {
+  margin: 0;
+  color: var(--text-color);
+}
+
+.version-item small {
+  color: var(--primary-color);
+}
+
